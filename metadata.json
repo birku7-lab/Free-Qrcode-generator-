@@ -1,0 +1,6 @@
+{
+  "name": "PyQR — Python QR Code Generator",
+  "description": "A clean QR code generator powered by a zero-dependency pure-Python ISO/IEC 18004 engine with PNG, SVG, and ASCII export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
